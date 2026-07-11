@@ -1,0 +1,30 @@
+# ============================================================
+# Global Food Rescue Optimizer (GFRO)
+# Python Dependencies
+# ============================================================
+
+# Data Analysis
+pandas>=2.2.0
+numpy>=2.2.0
+
+# Data Visualization
+matplotlib>=3.10.0
+
+# Statistical Visualization
+seaborn>=0.13.2
+
+# Interactive Visualization
+plotly>=6.0.0
+
+# Excel File Support
+openpyxl>=3.1.5
+
+# HTTP Requests (World Bank API)
+requests>=2.32.0
+
+# Machine Learning
+scikit-learn>=1.6.1
+
+# Jupyter Notebook
+jupyter>=1.1.1
+ipykernel>=6.29.5

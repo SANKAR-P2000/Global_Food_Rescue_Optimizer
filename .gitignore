@@ -1,0 +1,57 @@
+# ==========================================
+
+# Python
+
+# ==========================================
+
+# Virtual Environment
+
+.venv/
+venv/
+
+# Python Cache
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Distribution / Packaging
+
+build/
+dist/
+*.egg-info/
+
+# Jupyter Notebook
+
+.ipynb_checkpoints/
+
+# Environment Variables
+
+.env
+
+# Logs
+
+*.log
+
+# ==========================================
+
+# VS Code
+
+# ==========================================
+
+.vscode/
+
+# ==========================================
+
+# Operating System
+
+# ==========================================
+
+# Windows
+
+Thumbs.db
+Desktop.ini
+
+# macOS
+
+.DS_Store
