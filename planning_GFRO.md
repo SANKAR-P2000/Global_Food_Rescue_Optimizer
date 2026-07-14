@@ -14,13 +14,13 @@ The platform combines data analytics, machine learning, geospatial analysis, bus
 
 # Project Goals
 
-* Predict food surplus generation.
-* Reduce edible food waste.
-* Connect food donors with NGOs.
-* Recommend the optimal donation route.
-* Estimate the number of people who can be fed.
-* Calculate CO₂ emissions saved.
-* Provide insights through interactive dashboards.
+- Predict food surplus generation.
+- Reduce edible food waste.
+- Connect food donors with NGOs.
+- Recommend the optimal donation route.
+- Estimate the number of people who can be fed.
+- Calculate CO₂ emissions saved.
+- Provide insights through interactive dashboards.
 
 ---
 
@@ -36,35 +36,35 @@ This project aims to use data analytics and machine learning to proactively iden
 
 # Target Users
 
-* Restaurants
-* Hotels
-* Supermarkets
-* Wedding Halls
-* Schools
-* Colleges
-* Hospitals
-* NGOs
-* Food Banks
-* Government Organizations
-* Disaster Relief Teams
+- Restaurants
+- Hotels
+- Supermarkets
+- Wedding Halls
+- Schools
+- Colleges
+- Hospitals
+- NGOs
+- Food Banks
+- Government Organizations
+- Disaster Relief Teams
 
 ---
 
 # Technology Stack
 
-* Python
-* SQL
-* Pandas
-* NumPy
-* Scikit-Learn
-* Plotly
-* Folium
-* Streamlit
-* Power BI
-* Git
-* GitHub
-* VS Code
-* Jupyter Notebook
+- Python
+- SQL
+- Pandas
+- NumPy
+- Scikit-Learn
+- Plotly
+- Folium
+- Streamlit
+- Power BI
+- Git
+- GitHub
+- VS Code
+- Jupyter Notebook
 
 ---
 
@@ -703,10 +703,10 @@ feature/recommendation
 
 The completed platform will:
 
-* Predict future food surplus.
-* Recommend the best NGO for donation.
-* Estimate people fed.
-* Estimate CO₂ emissions saved.
-* Visualize insights with interactive dashboards.
-* Support data-driven food rescue decisions.
-* Demonstrate end-to-end data analytics skills suitable for a professional portfolio.
+- Predict future food surplus.
+- Recommend the best NGO for donation.
+- Estimate people fed.
+- Estimate CO₂ emissions saved.
+- Visualize insights with interactive dashboards.
+- Support data-driven food rescue decisions.
+- Demonstrate end-to-end data analytics skills suitable for a professional portfolio.

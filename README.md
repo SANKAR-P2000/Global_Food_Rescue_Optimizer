@@ -209,7 +209,7 @@ The project contains six interactive dashboards.
 ## Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/Global_Food_Rescue_Optimizer.git
+git clone https://github.com/<your-username>/Global-Food-Rescue-Optimizer.git
 ```
 
 ---
